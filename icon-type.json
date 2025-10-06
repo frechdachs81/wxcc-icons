@@ -142,7 +142,7 @@
       "color": "green"
     },
     "network_issue":{
-      "name": "active-speaker-alert-regular",
+      "name": "active-speaker-alert-bold",
       "color": "orange"
     },
     "network_error":{
