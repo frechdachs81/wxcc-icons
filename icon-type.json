@@ -136,6 +136,18 @@
     "multi events single day": {
       "name": "calendar-day-bold",
       "color": "yellow"
+    },
+    "network_good":{
+      "name": "active-speaker-bold",
+      "color": "green"
+    },
+    "network_issue":{
+      "name": "active-speaker-alert-regular",
+      "color": "orange"
+    },
+    "network_error":{
+      "name": "active-speaker-alert-bold",
+      "color": "red"
     }
   }
   
